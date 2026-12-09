@@ -1,6 +1,6 @@
 # STL 批量减面工具图文使用教程
 
-v1.8.0，适用于 Windows 10 / 11 64 位。[下载 Word 版](https://github.com/zzlkr/stl-batch-simplifier/releases/download/v1.8.0/STL_Batch_Simplifier_v1.8.0_User_Guide_zh-CN.docx)
+v1.8.0，适用于 Windows 10 / 11 64 位。
 
 用这个工具将一批 STL 的三角面数降下来，再用双视窗检查外形。拿不准减多少时，先选一个代表性零件预览，找到合适的参数再跑整批。
 
